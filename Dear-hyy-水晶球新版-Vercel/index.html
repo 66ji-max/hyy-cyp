@@ -4764,11 +4764,6 @@ function text(n){
   ['许个圣诞愿望吧。','你慢慢想，我等你。','许好啦']
  ][n]
  $('#words h1').textContent=lines[0];$('#sub').textContent=lines[1];$('#next span').textContent=lines[2]
-if (lines[1].startsWith('试着')) {
-  const bold = document.createElement('strong');
-  bold.textContent = '试着';
-  $('#sub').replaceChildren(bold, lines[1].slice(2));
-}
  $('#dedication').classList.toggle('show',n===3);star.hidden=n!==0
  if(!reduced)$('#words').animate([{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:780,easing:'ease-out'})
 }
