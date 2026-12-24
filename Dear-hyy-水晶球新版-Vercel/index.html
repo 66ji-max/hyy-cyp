@@ -409,7 +409,7 @@ article .red,.ps,.whisper b{color:#982b24;font-weight:400}
     <h2 id="greeting">Dear hyy<svg><use href="#heartLine"/></svg></h2>
     <article>
     <p>树亮起来的时候，我最想看的，<span>其实是你那一刻的表情。</span></p>
-    <p>圣诞快乐呀，hyy。<span>愿你这个冬天，</span><span>手里有热乎的，</span><span>心里有惦记的，</span><span>想见的人刚好也想见你。</span></p>
+    <p>圣诞快乐呀，hyy!<span>愿你这个冬天，</span><span>手里有热乎的，</span><span>心里有惦记的，</span><span>想见的人刚好也想见你。</span></p>
     <p>至于我想见谁，<span>信封上写了。嘿嘿 <span class="grin">(〃▽〃)</span></span></p>
     <p><span>希望 2027 年我们能见面。</span><span>到时候，</span><span>一起拍张照</span><span>挂在这棵树上，</span><span>好不好？</span></p>
     <p class="red miss">我很想你。</p>
@@ -4757,7 +4757,7 @@ function shut(){menu.hidden=true;more.setAttribute('aria-expanded','false')}
 function text(n){
  body.classList.toggle('showTree',n===0);rack.inert=n!==0;mark(null);pointer.hidden=true
  let lines=[
-  ['hyy，圣诞快乐。',learned?'长按树顶的星星 3 秒，听一句悄悄话。':'点点礼盒和挂件，再碰一下树顶的星星。',learned?'再读一遍信':'一起许愿'],
+  ['hyy，圣诞快乐!',learned?'长按树顶的星星 3 秒，听一句悄悄话。':'试着点点礼盒和挂件，再碰一下树顶的星星~',learned?'再读一遍信':'一起许愿'],
   ['星雨','拖一拖，换个角度看看。','回到树下'],
   ['星云','拖一拖，换个角度看看。','回到树下'],
   ['我的愿望里，有你。','还有几句话，只写给 hyy。','读我的信'],
@@ -4788,7 +4788,7 @@ menu.addEventListener('click',e=>{if(e.target.closest('#help,#camera,#fullscreen
 const ornaments=[
  {id:'bell26',label:'小金铃',tag:'A WISH  ·  01',title:'愿你睡个好觉',lines:['今晚就算圣诞老人来\n\u2002敲门，也让他明天再来。','一觉睡到自然醒，醒来就有好消息~'],x:-.22,y:1.58,z:.66,roll:-10,k:.96},
  {id:'instant26',label:'2027 的相框',tag:'OUR PHOTOS  ·  2027',title:'第一张，等我们一起拍',lines:['这几个位置，留给 2027 年的我们。','到时候，合照归你挑，我负责把它们挂上来。'],x:-1.06,y:.16,z:.91,roll:-10,k:1.02},
- {id:'letter26',label:'小信封',tag:'A WISH  ·  02',title:'给 hyy 的三个愿望',lines:['天天开心，不再孤单，狂吃不胖！','等见了面，咱俩一起吃好吃的。','长胖的名额留给我，嘿嘿。','记得要按时吃饭喔。'],x:1,y:.30,z:.94,roll:10,k:1.02},
+ {id:'letter26',label:'小信封',tag:'A WISH  ·  02',title:'给 hyy 的三个愿望',lines:['天天开心，不再孤单，狂吃不胖！','等见了面，咱俩一起吃好吃的。','长胖的名额留给我，嘿嘿。','记得要按时吃饭喔~'],x:1,y:.30,z:.94,roll:10,k:1.02},
  {id:'parcel1',label:'红色礼盒',tag:'CHRISTMAS  ·  01 / 02',title:'Keep × RDD 联名瑜伽垫',lines:['这份先偷偷告诉你。','以后你在垫子上伸个懒腰，要是顺便想起我一下，我就很开心了。'],x:-1.56,y:-1.55,z:1.18,roll:-6,k:1.24},
  {id:'parcel2',label:'绿色礼盒',tag:'CHRISTMAS  ·  02 / 02',title:'这份，先保密',lines:['快递已经在路上啦。','趁它还没到，要不要猜猜里面是什么？','我好像比你还期待拆开它的那一刻。'],x:1.36,y:-1.74,z:1.41,roll:7,k:1.25}
 ]
