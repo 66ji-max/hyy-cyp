@@ -1,0 +1,113 @@
+/* Two-character subset of LXGW WenKai TC Regular v1.330.
+Copyright 2022-2024 LXGW (https://github.com/lxgw/LxgwWenkaiTC)
+Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+*/
+@font-face {
+  font-family: "Winter Hint Supplement";
+  src: url(data:font/woff2;base64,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) format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+8BD5, U+7740;
+}
+
+.showTree #sub {
+  font-family: "Winter Hint Supplement", var(--hand);
+}
+
+.showTree #sub strong {
+  font-weight: inherit;
+}
